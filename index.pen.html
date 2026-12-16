@@ -1,0 +1,152 @@
+<!-- Lintasan Animasi Mobil (Muncul saat logo SM04 diklik) -->
+<div id="raceOverlay" class="race-overlay">
+  <div class="car-lane mclaren-lane">
+    <div class="car-badge">MCLAREN #4 • LANDO NORRIS</div>
+    <svg class="f1-car" viewBox="0 0 220 70" fill="none">
+      <!-- Sayap Belakang -->
+      <rect x="6" y="16" width="12" height="38" rx="2" fill="#111" stroke="#ff6b00" stroke-width="2"/>
+      <!-- Bodi Utama Papaya Orange -->
+      <path d="M18 24 L85 18 L155 26 L205 32 L205 38 L155 44 L85 52 L18 46 Z" fill="#ff6b00"/>
+      <!-- Aksen Hitam & Kokpit -->
+      <path d="M68 26 L118 26 L126 35 L118 44 L68 44 Z" fill="#111111"/>
+      <circle cx="96" cy="35" r="6" fill="#d2ff00"/>
+      <!-- Sayap Depan -->
+      <path d="M192 14 L214 20 L214 50 L192 56 Z" fill="#111" stroke="#ff6b00" stroke-width="2"/>
+      <!-- Roda -->
+      <rect x="30" y="6" width="28" height="11" rx="3" fill="#1a1a1a" stroke="#ff6b00" stroke-width="1.5"/>
+      <rect x="30" y="53" width="28" height="11" rx="3" fill="#1a1a1a" stroke="#ff6b00" stroke-width="1.5"/>
+      <rect x="148" y="8" width="24" height="10" rx="3" fill="#1a1a1a" stroke="#ff6b00" stroke-width="1.5"/>
+      <rect x="148" y="52" width="24" height="10" rx="3" fill="#1a1a1a" stroke="#ff6b00" stroke-width="1.5"/>
+    </svg>
+  </div>
+
+  <div class="car-lane mercedes-lane">
+    <div class="car-badge">MERCEDES #12 • KIMI ANTONELLI</div>
+    <svg class="f1-car" viewBox="0 0 220 70" fill="none">
+      <!-- Sayap Belakang -->
+      <rect x="6" y="16" width="12" height="38" rx="2" fill="#111" stroke="#00e5ff" stroke-width="2"/>
+      <!-- Bodi Utama Hitam & Silver -->
+      <path d="M18 24 L85 18 L155 26 L205 32 L205 38 L155 44 L85 52 L18 46 Z" fill="#181c20" stroke="#00e5ff" stroke-width="2"/>
+      <!-- Garis Petronas Neon Blue -->
+      <path d="M24 35 L195 35" stroke="#00e5ff" stroke-width="4"/>
+      <!-- Kokpit -->
+      <path d="M68 26 L118 26 L126 35 L118 44 L68 44 Z" fill="#09090b"/>
+      <circle cx="96" cy="35" r="6" fill="#00e5ff"/>
+      <!-- Sayap Depan -->
+      <path d="M192 14 L214 20 L214 50 L192 56 Z" fill="#111" stroke="#00e5ff" stroke-width="2"/>
+      <!-- Roda -->
+      <rect x="30" y="6" width="28" height="11" rx="3" fill="#1a1a1a" stroke="#00e5ff" stroke-width="1.5"/>
+      <rect x="30" y="53" width="28" height="11" rx="3" fill="#1a1a1a" stroke="#00e5ff" stroke-width="1.5"/>
+      <rect x="148" y="8" width="24" height="10" rx="3" fill="#1a1a1a" stroke="#00e5ff" stroke-width="1.5"/>
+      <rect x="148" y="52" width="24" height="10" rx="3" fill="#1a1a1a" stroke="#00e5ff" stroke-width="1.5"/>
+    </svg>
+  </div>
+</div>
+
+<!-- Header dengan Logo SM04 Interaktif -->
+<header>
+  <button id="smLogoBtn" class="sm-logo" title="Klik untuk meluncurkan mobil McLaren & Mercedes!">
+    <svg width="88" height="44" viewBox="0 0 120 56" fill="none">
+      <!-- Bingkai miring ala logo pembalap -->
+      <polygon points="10,4 116,4 106,52 0,52" fill="#111115" stroke="url(#smGrad)" stroke-width="2.5"/>
+      <!-- Monogram SM -->
+      <text x="16" y="38" fill="#ffffff" font-family="Arial Black, sans-serif" font-weight="900" font-size="27" font-style="italic" letter-spacing="-1">SM</text>
+      <!-- Nomor 04 -->
+      <text x="68" y="38" fill="url(#smGrad)" font-family="Arial Black, sans-serif" font-weight="900" font-size="27" font-style="italic">04</text>
+      <defs>
+        <linearGradient id="smGrad" x1="0" y1="0" x2="120" y2="56" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#ff6b00"/>
+          <stop offset="100%" stop-color="#00e5ff"/>
+        </linearGradient>
+      </defs>
+    </svg>
+    <span class="logo-hint">KLIK LOGO</span>
+  </button>
+
+  <nav class="nav-links">
+    <a href="#favorites">FAVORITES</a>
+    <a href="#socials">SOCIALS</a>
+    <button id="launchBtn" class="race-trigger">LAUNCH CARS</button>
+  </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+  <div class="driver-tag">DRIVER NO. <span>#04</span> • PERSONAL HUB</div>
+  <h1>SALWA <span class="gradient-text">MAULIDYA</span></h1>
+  <blockquote class="motto">
+    "What matters most isn't where you begin, but how you evolve from there"
+  </blockquote>
+  <div class="hero-buttons">
+    <a href="#favorites" class="btn-primary">EXPLORE PASSIONS</a>
+    <button id="heroRaceBtn" class="btn-secondary">MCLAREN vs MERCEDES</button>
+  </div>
+</section>
+
+<!-- 4 Kartu Cabang Olahraga & Atlet Favorit -->
+<section id="favorites" class="section-wrap">
+  <div class="section-header">
+    <span class="sub-label">01 // ON & OFF TRACK</span>
+    <h2>FAVORITE SPORTS & ATHLETES</h2>
+  </div>
+
+  <div class="grid">
+    <!-- Formula 1 -->
+    <div class="card card-orange">
+      <div class="card-top">
+        <span class="sport-badge orange">FORMULA 1</span>
+        <span class="num-tag">#04 / #12</span>
+      </div>
+      <h3>Lando Norris & Kimi Antonelli</h3>
+      <p>Mendukung kecepatan <strong>McLaren</strong> bersama Lando Norris dan generasi baru <strong>Mercedes</strong> bersama Kimi Antonelli di lintasan F1.</p>
+    </div>
+
+    <!-- Ice Hockey -->
+    <div class="card card-blue">
+      <div class="card-top">
+        <span class="sport-badge blue">ICE HOCKEY • SJS</span>
+        <span class="num-tag">NHL</span>
+      </div>
+      <h3>Macklin Celebrini & Will Smith</h3>
+      <p>Mengikuti aksi cepat di atas es bersama tim favorit <strong>San Jose Sharks (SJS)</strong> dan duo muda berbakat mereka.</p>
+    </div>
+
+    <!-- Football -->
+    <div class="card card-orange">
+      <div class="card-top">
+        <span class="sport-badge orange">FOOTBALL</span>
+        <span class="num-tag">BARÇA</span>
+      </div>
+      <h3>Fermín López & Lamine Yamal</h3>
+      <p>Menikmati permainan kreatif dan energi penuh determinasi dari dua bintang muda sepak bola favorit.</p>
+    </div>
+
+    <!-- MotoGP -->
+    <div class="card card-blue">
+      <div class="card-top">
+        <span class="sport-badge blue">MOTOGP</span>
+        <span class="num-tag">GP</span>
+      </div>
+      <h3>Jorge Martín & Fermín Aldeguer</h3>
+      <p>Adu cepat dan manuver berani di setiap tikungan sirkuit MotoGP bersama Jorge Martín dan Fermín Aldeguer.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer & Tautan Media Sosial -->
+<footer id="socials">
+  <div class="footer-tag">CONNECT WITH SALWA • #04</div>
+  <h2>FIND ME ON SOCIALS</h2>
+  <p class="footer-note">Klik tombol di bawah untuk langsung menuju halaman profil:</p>
+
+  <div class="social-grid">
+    <a href="https://instagram.com/@4rchlvs" target="_blank" rel="noopener noreferrer" class="social-btn orange-hover">INSTAGRAM</a>
+    <a href="https://tiktok.com/@anyway.cs" target="_blank" rel="noopener noreferrer" class="social-btn blue-hover">TIKTOK</a>
+    <a href="https://youtube.com/@SALWA.MAULIDYA" target="_blank" rel="noopener noreferrer" class="social-btn orange-hover">YOUTUBE</a>
+    <a href="https://linkedin.com/in/SALWA MAULIDYA" target="_blank" rel="noopener noreferrer" class="social-btn blue-hover">LINKEDIN</a>
+    <a href="mailto:Contact.salwamaulidya@gmail.com" class="social-btn orange-hover">GMAIL</a>
+    <a href="https://@nyskclannieca" target="_blank" rel="noopener noreferrer" class="social-btn blue-hover">TWITTER / X</a>
+  </div>
+
+  <div class="copyright">© 2026 SALWA MAULIDYA (#04). DESIGNED WITH NEON RACING SPIRIT.</div>
+</footer>
